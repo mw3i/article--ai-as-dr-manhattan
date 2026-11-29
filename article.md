@@ -16,13 +16,13 @@ Regarding the development of AI/ASI, the story goes: individual scientists, comp
 - creation of a being/species more intelligent and powerful than humans (ASI), and the risks associated with that.
 - etc etc
 
-It's easy to imagine how the end result could lead to either (a) near-infinite human flourishing, or (b) a horrific end to the human species -- and all the things in between. One could even argue that the possibility for human extinction itself outweighs whatever benefits ASI could bring. But, that requires humanity to resolve the collective action problem that would pause ASI's development, which at present looks unlikely.
+It's easy to imagine how the end result could lead to either (a) near-infinite human flourishing, or (b) a horrific end to the human species -- and all the things in between. One could even argue that the possibility for human extinction itself outweighs whatever benefits ASI could bring. But, that requires humanity to solve the collective action problem that would pause ASI's development, which at present looks unlikely.
 
 # How do we solve collective action problems and facilitate cooperation?
 
 (skip to the next section if you already have a handle on collective action problems)
 
-There are many barriers to solving a collective action problem. The most obvious is that local incentives direct individual agents to move in the direction opposite of the solution. For example, imagine a village that lives off the fish from a local river. The river can easily sustain the village for the season as long as they avoid fishing too much (and collapsing the fish population). However, each individual is trying to capture as big of a surplus as possible, even if that surplus exceeds their particular needs for that season. How does the village solve that collective action problem? They all agree to strictly adhere to a fishing quota, ensuring the catch never exceeds what the river can sustain.
+There are many barriers to solving a collective action problem. The most obvious is that local incentives direct individual agents to move in the direction opposite of a globally better solution. For example, imagine a village that lives off the fish from a local river. The river can easily sustain the village for the season as long as they avoid fishing too much (and collapsing the fish population). However, each individual is trying to capture as big of a surplus as possible, even if that surplus exceeds their particular needs for that season. How does the village solve that collective action problem? They all agree to strictly adhere to a fishing quota, ensuring the catch never exceeds what the river can sustain.
 
 ![Fishing payoff matrix](<figs/fishing-dilemma.png>)
 
@@ -40,17 +40,17 @@ The movie _Watchmen_ places humanity against a backdrop of nuclear Armageddon du
 
 You probably can see where I'm going with this. ASI, once it arrives, will likely create serious challenges. Humanity will have to rework its social contracts, discover new institutions to find meaning, and importantly: safely manage an organism smarter than itself. Successfully facing these challenges -- as well as the variety of other existential challenges we face -- is going to require species-level social cooperation. Standing in the way of that are collective action problems that we haven't yet resolved. Our current condition does not make a smooth resolution likely, since our primary enemies are different factions within our own species rather than an external actor that threatens us into cooperation. 
 
-The hypothetical threat of ASI is unlikely to serve as that external threat, especially when its development could also lead to extremely positive payoffs that nearly all of us desire (material abundance, the end of disease, extended lifespans). However, once ASI arrives, should it be as dangerous or existentially threatening as we predict, it serves as the external threat that could make the consequences of defection very obvious and very imminent -- solving our own incentive alignment problem.
+The hypothetical threat of ASI is unlikely to serve as that external threat, especially when its development could also lead to extremely positive payoffs that nearly all of us desire (material abundance, the end of disease, extended lifespans). However, once ASI arrives, should it be as dangerous or existentially threatening as many predict, it serves as the external threat that could make the consequences of social defection very obvious and very imminent -- solving our own incentive alignment problem.
 
 ![Rival groups cooperating against a shared external threat](<figs/cooperation-external-threat.png>)
 
 # What could go wrong?
 
-One key variable that would influence whether humanity can align itself against the collective threat of ASI is the timing of the consequences. If ASI develops incrementally enough that we experience a series of mild but progressively worse catastrophes, then we'll have time to layer on safeguards and react to the various shocks it's likely to bring. Alternatively, ASI could lead to a species-ending catastrophe right away (e.g., allowing rogue actors to build bioweapons) before we have time to align ourselves against it.
+One key variable that would influence whether humanity can successfully align itself against the collective threat of ASI is the timing of the consequences. If ASI develops incrementally enough that we experience a series of mild but progressively worse catastrophes, then we'll have time to layer on safeguards and react to the various shocks it's likely to bring. Alternatively, ASI could lead to a species-ending catastrophe right away (e.g., allowing rogue actors to build bioweapons), and we won't get the chance to react.
 
 ![A discussion of safeguards while robots attack cities](<figs/evolves-too-fast.png>)
 
-Another potential barrier to the best-case-scenario I'm laying out is whether our hatred of each other trumps our love of our own lives. "We love death more than you love life" (or something along those lines) is not an implausible stance to imagine human factions taking towards each other. Should enough humans take that stance, ASI ceases to be a common enemy -- instead, the enemy of my enemy becomes my friend. However, "I'd rather die than see you alive" _seems_ like an uncommon stance among most modern factions, but that's probably an empirical question to be resolved in its own post.
+Another potential barrier to the best-case-scenario I'm laying out is whether our hatred of each other trumps our love of our own lives. "We love death more than you love life" (or something along those lines) is not an implausible stance to imagine human factions taking towards each other. Should enough humans take that stance, ASI ceases to be a common enemy -- instead, the enemy of our enemy becomes our friend. However, "I'd rather die than see you alive" _seems_ like an uncommon stance among most modern factions, but that's probably an empirical question to be resolved in its own post.
 
 ![Flipping the table](<figs/table flip.gif>)
 
@@ -60,13 +60,10 @@ A third possibility is that humanity just loses the will to solve the problem at
 
 # Conclusions
 
-And that's basically the thesis. ASI is in progress, poised to arrive sometime sooner than many of us would like. Whatever shape it takes is likely to present us with a particular set of challenges and risks, some of which we'll bear collectively. This could lead to a scenario where the "mutual defect" cell in all of our payoff matrices becomes very very negative, forcing us into an equilibrium where we have to cooperate -- at least until the external threat is dealt with. This might happen if ASI becomes an extinction-level threat, but also if the threat is small (like, say, a massive cultural crisis of meaning). This isn't to say we should push ASI development just so we can give ourselves a Dr. Manhattan to align against, but our collective action problems aren't just going to solve themselves ¯`\_(ツ)_/¯`. Plus, for those of you that are bearish on humanity anyways (ASI or not), what's the worst that can happen?
+And that's basically the thesis. ASI is in progress, poised to arrive sometime sooner than many of us would like. Whatever shape it takes is likely to present us with a particular set of challenges and risks, some of which we'll bear collectively. This could lead to a scenario where the "mutual defect" cell in all of our payoff matrices becomes very very negative, forcing us into an equilibrium where we have to cooperate -- at least until the external threat is dealt with. This might happen if ASI becomes an extinction-level threat, but also if the threat is small (like, say, a massive cultural crisis of meaning). This isn't to say we should push forward with ASI just so we can give ourselves a Dr. Manhattan to align against, but our collective action problems aren't just going to solve themselves ¯`\_(ツ)_/¯`. Plus, for those of you that are bearish on humanity anyways (ASI or not), what's the worst that can happen?
 
-# Note
-
-AI transparency note: AI was used to proofread for typos, and to make the diagrams based on a description I provided (with the exception of 'cooperation-external-threat.png', which ChatGPT came up with on its own). No words were written by AI, directly or indirectly (excluding text inside of figures).
-
-Version history published [here](https://github.com/mw3i/article--ai-as-dr-manhattan) for transparency. I'll also post the full chatgpt transcript if people want further transparency.
+# Notes
+AI transparency note: AI was used to proofread for typos, and to make the diagrams based on a description I provided (with the exception of 'cooperation-external-threat.png', which ChatGPT came up with on its own). No words were written by AI, directly or indirectly (excluding text inside of figures). Version history published [here](https://github.com/mw3i/article--ai-as-dr-manhattan). I'll also post the full chatgpt transcript if people want further transparency.
 
 # Footnotes
 
