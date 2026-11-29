@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="880" viewBox="0 0 1400 880">
+<title>Uncertain payoff matrices</title>
+<desc>Three fishers stand in a shared river. Each imagines a cooperate-or-defect payoff matrix with question marks in all four outcomes.</desc>
+<rect width="1400" height="880" fill="#000"/>
+<g font-family="Georgia, serif" fill="#fff">
+<path d="M0 565 Q240 500 455 565 T930 550 T1400 545 L1400 880 H0Z" fill="#102B35"/>
+<path d="M0 565 Q240 500 455 565 T930 550 T1400 545" fill="none" stroke="#4C7886" stroke-width="3"/>
+
+<path d="M75 655 q31.25 -10 62.5 0 t62.5 0" fill="none" stroke="#416471" stroke-width="2" opacity=".7"/>
+<path d="M310 792 q25.0 -10 50.0 0 t50.0 0" fill="none" stroke="#416471" stroke-width="2" opacity=".7"/>
+<path d="M520 615 q21.25 -10 42.5 0 t42.5 0" fill="none" stroke="#416471" stroke-width="2" opacity=".7"/>
+<path d="M725 820 q33.75 -10 67.5 0 t67.5 0" fill="none" stroke="#416471" stroke-width="2" opacity=".7"/>
+<path d="M900 655 q25.0 -10 50.0 0 t50.0 0" fill="none" stroke="#416471" stroke-width="2" opacity=".7"/>
+<path d="M1110 780 q38.75 -10 77.5 0 t77.5 0" fill="none" stroke="#416471" stroke-width="2" opacity=".7"/>
+<path d="M45 835 q27.5 -10 55.0 0 t55.0 0" fill="none" stroke="#416471" stroke-width="2" opacity=".7"/>
+<path d="M1210 610 q27.5 -10 55.0 0 t55.0 0" fill="none" stroke="#416471" stroke-width="2" opacity=".7"/>
+<path d="M480 850 q23.75 -10 47.5 0 t47.5 0" fill="none" stroke="#416471" stroke-width="2" opacity=".7"/>
+<rect x="45" y="48" width="390" height="355" rx="48" fill="#080B0D" stroke="#E5E8EA" stroke-width="2.5"/>
+<circle cx="265" cy="432" r="13" fill="#080B0D" stroke="#E5E8EA" stroke-width="2"/>
+<circle cx="247" cy="466" r="7" fill="#080B0D" stroke="#E5E8EA" stroke-width="2"/>
+<text x="240" y="88" text-anchor="middle" font-size="20">Other fishers</text>
+<text x="70" y="130" font-size="18">Me</text>
+<text x="218" y="130" text-anchor="middle" font-size="17">Cooperate</text>
+<text x="340" y="130" text-anchor="middle" font-size="17">Defect</text>
+<rect x="157" y="150" width="122" height="104" fill="#153D2C"/>
+<rect x="279" y="254" width="122" height="104" fill="#4A2020"/>
+<path d="M157 150 H401 V358 H157 Z M279 150 V358 M157 254 H401" fill="none" stroke="#8A9399" stroke-width="1.5"/>
+<text x="144" y="210" text-anchor="end" font-size="16">Cooperate</text>
+<text x="144" y="314" text-anchor="end" font-size="16">Defect</text>
+<text x="218" y="216" text-anchor="middle" font-size="37">?, ?</text>
+<text x="340" y="210" text-anchor="middle" font-size="13">They get more fish</text>
+<text x="218" y="314" text-anchor="middle" font-size="13">I get more fish</text>
+<text x="340" y="320" text-anchor="middle" font-size="37">?</text>
+<g fill="none" stroke="#F2F1EA" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="240" cy="520" r="23" fill="#000"/>
+<path d="M240 544 V630 M240 566 L275 591 L307 566 M240 571 L211 603 M240 630 L214 703 M240 630 L269 703"/>
+<path d="M211 502 H269 M222 501 L228 486 H253 L260 501" stroke-width="4" fill="#000"/>
+<path d="M297 579 L368 490" stroke-width="3"/>
+</g>
+<path d="M368 490 Q391 567 386 695" fill="none" stroke="#B9C6CC" stroke-width="1.5"/>
+<ellipse cx="386" cy="702" rx="20" ry="5" fill="none" stroke="#668B98" stroke-width="2"/>
+<path d="M193 709 Q240 720 289 708" fill="none" stroke="#668B98" stroke-width="2"/>
+<text x="240" y="760" text-anchor="middle" font-size="21">Fisher A</text>
+<rect x="505" y="48" width="390" height="355" rx="48" fill="#080B0D" stroke="#E5E8EA" stroke-width="2.5"/>
+<circle cx="725" cy="432" r="13" fill="#080B0D" stroke="#E5E8EA" stroke-width="2"/>
+<circle cx="707" cy="466" r="7" fill="#080B0D" stroke="#E5E8EA" stroke-width="2"/>
+<text x="700" y="88" text-anchor="middle" font-size="20">Other fishers</text>
+<text x="530" y="130" font-size="18">Me</text>
+<text x="678" y="130" text-anchor="middle" font-size="17">Cooperate</text>
+<text x="800" y="130" text-anchor="middle" font-size="17">Defect</text>
+<rect x="617" y="150" width="122" height="104" fill="#153D2C"/>
+<rect x="739" y="254" width="122" height="104" fill="#4A2020"/>
+<path d="M617 150 H861 V358 H617 Z M739 150 V358 M617 254 H861" fill="none" stroke="#8A9399" stroke-width="1.5"/>
+<text x="604" y="210" text-anchor="end" font-size="16">Cooperate</text>
+<text x="604" y="314" text-anchor="end" font-size="16">Defect</text>
+<text x="678" y="216" text-anchor="middle" font-size="37">?, ?</text>
+<text x="800" y="210" text-anchor="middle" font-size="13">They get more fish</text>
+<text x="678" y="314" text-anchor="middle" font-size="13">I get more fish</text>
+<text x="800" y="320" text-anchor="middle" font-size="37">?</text>
+<g fill="none" stroke="#F2F1EA" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="700" cy="520" r="23" fill="#000"/>
+<path d="M700 544 V630 M700 566 L735 591 L767 566 M700 571 L671 603 M700 630 L674 703 M700 630 L729 703"/>
+<path d="M671 502 H729 M682 501 L688 486 H713 L720 501" stroke-width="4" fill="#000"/>
+<path d="M757 579 L828 490" stroke-width="3"/>
+</g>
+<path d="M828 490 Q851 567 846 695" fill="none" stroke="#B9C6CC" stroke-width="1.5"/>
+<ellipse cx="846" cy="702" rx="20" ry="5" fill="none" stroke="#668B98" stroke-width="2"/>
+<path d="M653 709 Q700 720 749 708" fill="none" stroke="#668B98" stroke-width="2"/>
+<text x="700" y="760" text-anchor="middle" font-size="21">Fisher B</text>
+<rect x="965" y="48" width="390" height="355" rx="48" fill="#080B0D" stroke="#E5E8EA" stroke-width="2.5"/>
+<circle cx="1185" cy="432" r="13" fill="#080B0D" stroke="#E5E8EA" stroke-width="2"/>
+<circle cx="1167" cy="466" r="7" fill="#080B0D" stroke="#E5E8EA" stroke-width="2"/>
+<text x="1160" y="88" text-anchor="middle" font-size="20">Other fishers</text>
+<text x="990" y="130" font-size="18">Me</text>
+<text x="1138" y="130" text-anchor="middle" font-size="17">Cooperate</text>
+<text x="1260" y="130" text-anchor="middle" font-size="17">Defect</text>
+<rect x="1077" y="150" width="122" height="104" fill="#153D2C"/>
+<rect x="1199" y="254" width="122" height="104" fill="#4A2020"/>
+<path d="M1077 150 H1321 V358 H1077 Z M1199 150 V358 M1077 254 H1321" fill="none" stroke="#8A9399" stroke-width="1.5"/>
+<text x="1064" y="210" text-anchor="end" font-size="16">Cooperate</text>
+<text x="1064" y="314" text-anchor="end" font-size="16">Defect</text>
+<text x="1138" y="216" text-anchor="middle" font-size="37">?, ?</text>
+<text x="1260" y="210" text-anchor="middle" font-size="13">They get more fish</text>
+<text x="1138" y="314" text-anchor="middle" font-size="13">I get more fish</text>
+<text x="1260" y="320" text-anchor="middle" font-size="37">?</text>
+<g fill="none" stroke="#F2F1EA" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="1160" cy="520" r="23" fill="#000"/>
+<path d="M1160 544 V630 M1160 566 L1195 591 L1227 566 M1160 571 L1131 603 M1160 630 L1134 703 M1160 630 L1189 703"/>
+<path d="M1131 502 H1189 M1142 501 L1148 486 H1173 L1180 501" stroke-width="4" fill="#000"/>
+<path d="M1217 579 L1288 490" stroke-width="3"/>
+</g>
+<path d="M1288 490 Q1311 567 1306 695" fill="none" stroke="#B9C6CC" stroke-width="1.5"/>
+<ellipse cx="1306" cy="702" rx="20" ry="5" fill="none" stroke="#668B98" stroke-width="2"/>
+<path d="M1113 709 Q1160 720 1209 708" fill="none" stroke="#668B98" stroke-width="2"/>
+<text x="1160" y="760" text-anchor="middle" font-size="21">Fisher C</text>
+</g></svg>

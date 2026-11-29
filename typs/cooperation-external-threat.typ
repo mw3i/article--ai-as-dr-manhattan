@@ -1,0 +1,47 @@
+#set page(width: 1040pt, height: 610pt, margin: 0pt, fill: black)
+#set text(font: "Libertinus Serif", size: 16pt, fill: white)
+#set par(leading: 0.5em)
+#let green = rgb("74C69D")
+#let red = rgb("F08080")
+#let gray = rgb("9AA6AD")
+#let at(x, y, body) = place(top + left, dx: x * 1pt, dy: y * 1pt, body)
+#let label(x, y, width, body, size: 16pt, color: white) = at(x, y, block(width: width * 1pt)[#align(center)[#text(size: size, fill: color)[#body]]])
+#let person(color) = box(width: 30pt, height: 65pt)[
+  #at(8, 0, circle(radius: 7pt, stroke: 2pt + color, fill: black))
+  #at(15, 15, line(end: (0pt, 27pt), stroke: 2pt + color))
+  #at(15, 23, line(end: (-12pt, 13pt), stroke: 2pt + color))
+  #at(15, 23, line(end: (12pt, 13pt), stroke: 2pt + color))
+  #at(15, 42, line(end: (-11pt, 19pt), stroke: 2pt + color))
+  #at(15, 42, line(end: (11pt, 19pt), stroke: 2pt + color))
+]
+#let group(x, y, name, color) = {
+  at(x, y, rect(width: 165pt, height: 170pt, radius: 30pt, stroke: 1.5pt + color, fill: black))
+  label(x, y + 17, 165, name, size: 19pt)
+  at(x + 24, y + 71, person(color))
+  at(x + 68, y + 61, person(color))
+  at(x + 112, y + 71, person(color))
+}
+
+#at(520, 35, line(end: (0pt, 520pt), stroke: 0.7pt + rgb("40484D")))
+#label(25, 35, 470, [Before: rival groups], size: 25pt)
+#label(545, 35, 470, [After: a shared threat], size: 25pt)
+#label(45, 91, 430, [Competition between groups], color: gray)
+#label(565, 91, 430, [Cooperation against an external threat], color: gray)
+
+#group(40, 263, [Group A], white)
+#group(315, 263, [Group B], white)
+#label(210, 318, 100, [⇄], size: 47pt, color: red)
+#label(210, 381, 100, [Conflict], size: 15pt, color: red)
+
+#at(690, 144, rect(width: 180pt, height: 59pt, radius: 12pt, stroke: 1.5pt + red, fill: rgb("331818")))
+#label(690, 162, 180, [External threat], size: 20pt, color: red)
+#label(750, 209, 60, [↑], size: 43pt, color: green)
+#at(555, 263, rect(width: 450pt, height: 225pt, radius: 32pt, stroke: 2pt + green, fill: rgb("0C2118")))
+#group(575, 283, [Group A], green)
+#group(820, 283, [Group B], green)
+#label(741, 331, 78, [↔], size: 38pt, color: green)
+#label(740, 392, 80, [Cooperate], size: 13pt, color: green)
+#label(655, 460, 250, [Shared interest in survival], size: 15pt, color: green)
+
+#label(40, 521, 440, [Each group sees the other as its opponent.], size: 17pt)
+#label(560, 521, 440, [A common threat can make cooperation #linebreak() more valuable than continued conflict.], size: 17pt)
