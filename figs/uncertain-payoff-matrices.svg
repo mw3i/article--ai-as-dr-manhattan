@@ -27,7 +27,7 @@
 <path d="M157 150 H401 V358 H157 Z M279 150 V358 M157 254 H401" fill="none" stroke="#8A9399" stroke-width="1.5"/>
 <text x="144" y="210" text-anchor="end" font-size="16">Cooperate</text>
 <text x="144" y="314" text-anchor="end" font-size="16">Defect</text>
-<text x="218" y="216" text-anchor="middle" font-size="37">?, ?</text>
+<text x="218" y="216" text-anchor="middle" font-size="37">?</text>
 <text x="340" y="210" text-anchor="middle" font-size="13">They get more fish</text>
 <text x="218" y="314" text-anchor="middle" font-size="13">I get more fish</text>
 <text x="340" y="320" text-anchor="middle" font-size="37">?</text>
@@ -53,7 +53,7 @@
 <path d="M617 150 H861 V358 H617 Z M739 150 V358 M617 254 H861" fill="none" stroke="#8A9399" stroke-width="1.5"/>
 <text x="604" y="210" text-anchor="end" font-size="16">Cooperate</text>
 <text x="604" y="314" text-anchor="end" font-size="16">Defect</text>
-<text x="678" y="216" text-anchor="middle" font-size="37">?, ?</text>
+<text x="678" y="216" text-anchor="middle" font-size="37">?</text>
 <text x="800" y="210" text-anchor="middle" font-size="13">They get more fish</text>
 <text x="678" y="314" text-anchor="middle" font-size="13">I get more fish</text>
 <text x="800" y="320" text-anchor="middle" font-size="37">?</text>
@@ -79,7 +79,7 @@
 <path d="M1077 150 H1321 V358 H1077 Z M1199 150 V358 M1077 254 H1321" fill="none" stroke="#8A9399" stroke-width="1.5"/>
 <text x="1064" y="210" text-anchor="end" font-size="16">Cooperate</text>
 <text x="1064" y="314" text-anchor="end" font-size="16">Defect</text>
-<text x="1138" y="216" text-anchor="middle" font-size="37">?, ?</text>
+<text x="1138" y="216" text-anchor="middle" font-size="37">?</text>
 <text x="1260" y="210" text-anchor="middle" font-size="13">They get more fish</text>
 <text x="1138" y="314" text-anchor="middle" font-size="13">I get more fish</text>
 <text x="1260" y="320" text-anchor="middle" font-size="37">?</text>
