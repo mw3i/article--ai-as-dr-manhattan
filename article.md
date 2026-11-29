@@ -66,7 +66,7 @@ And that's basically the thesis. ASI is in progress, poised to arrive sometime s
 
 AI transparency note: AI was used to proofread for typos, and to make the diagrams based on a description I provided (with the exception of 'cooperation-external-threat.png', which ChatGPT came up with). No words were written by AI, directly or indirectly (excluding text inside of figures).
 
-Version history published [here](https://github.com/mw3i/article--ai-as-dr-manhattan) for transparency.
+Version history published [here](https://github.com/mw3i/article--ai-as-dr-manhattan) for transparency. I'll also post the full chatgpt transcript if people want further transparency.
 
 # Footnotes
 
