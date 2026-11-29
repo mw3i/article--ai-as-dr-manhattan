@@ -34,7 +34,7 @@ Humanity seems to have evolved various psycho-social and cultural mechanisms tha
 
 # ASI as Dr. Manhattan
 
-The movie _The Watchmen_ places humanity against a backdrop of nuclear Armegeddon due to the conflict between the US and the USSR (and their failure to cooperate). [SPOILER] The villain of the film (Ozymandias), intent on saving humanity from annihilation, comes up with a clever solution to resolve the collective action problem facing the US and the USSR (a nuclear arms race neither could get out of). He bombs a bunch of major cities throughout the world -- killing millions -- and blames it on the only superhuman character in the film capable of such an act: Dr. Manhattan. Facing a new common enemy, the US and USSR agree to cooperate -- ending their conflict and saving humanity from extinction.
+The movie _Watchmen_ places humanity against a backdrop of nuclear Armageddon due to the conflict between the US and the USSR (and their failure to cooperate). [SPOILER] The villain of the film (Ozymandias), intent on saving humanity from annihilation, comes up with a clever solution to resolve the collective action problem facing the US and the USSR (a nuclear arms race neither could get out of). He bombs a bunch of major cities throughout the world -- killing millions -- and blames it on the only superhuman character in the film capable of such an act: Dr. Manhattan. Facing a new common enemy, the US and USSR agree to cooperate -- ending their conflict and saving humanity from extinction.
 
 ![Watchmen final scene](<figs/watchmen final scene.jpg>)
 
@@ -50,7 +50,7 @@ One key variable that would influence whether humanity can align itself against 
 
 ![A discussion of safeguards while robots attack cities](<figs/evolves-too-fast.png>)
 
-Another potential barrier to the best-case-scenario I'm laying out is whether our hatred of each other trumps our love of our own lives. "We love death more than you love life" (or something along those lines) is not an implausible stance to imagine human factions taking towards each other. Should enough humans take that stance, ASI ceases to be a common enemy -- instead, the enemy of my enemy becomes my friend. However, "I'd rather die than see you alive" _seems_ like an uncommon stance among most modern factions, but that's probably an empirical question to be resolve in its own post.
+Another potential barrier to the best-case-scenario I'm laying out is whether our hatred of each other trumps our love of our own lives. "We love death more than you love life" (or something along those lines) is not an implausible stance to imagine human factions taking towards each other. Should enough humans take that stance, ASI ceases to be a common enemy -- instead, the enemy of my enemy becomes my friend. However, "I'd rather die than see you alive" _seems_ like an uncommon stance among most modern factions, but that's probably an empirical question to be resolved in its own post.
 
 ![Flipping the table](<figs/table flip.gif>)
 
@@ -60,11 +60,13 @@ A third possibility is that humanity just loses the will to solve the problem at
 
 # Conclusions
 
-And that's basically the thesis. ASI is in progress, poised to arrive sometime sooner than many of us would like. Whatever shape it takes is likely to present us with a particular set of challenges and risks, some of which we'll bear collectively. This could lead to a scenario where the "mutual defect" cell in all of our payoff matrices becomes very very negative, forcing us into an equilibrium where we have to cooperate -- at least until the external threat is dealt with. This might happen if ASI becomes an extinction-level threat, but also if the threat is small (like, say, a massive cultural crisis of meaning). This isn't to say we should push ASI development just so we can give ourselves a Dr. Manhattan to align against, but our collective action problems aren't just going to solve themselves ¯\_(ツ)_/¯. Plus, for those of you that are bearish on humanity anyways (ASI or not), what's the worst that can happen?
+And that's basically the thesis. ASI is in progress, poised to arrive sometime sooner than many of us would like. Whatever shape it takes is likely to present us with a particular set of challenges and risks, some of which we'll bear collectively. This could lead to a scenario where the "mutual defect" cell in all of our payoff matrices becomes very very negative, forcing us into an equilibrium where we have to cooperate -- at least until the external threat is dealt with. This might happen if ASI becomes an extinction-level threat, but also if the threat is small (like, say, a massive cultural crisis of meaning). This isn't to say we should push ASI development just so we can give ourselves a Dr. Manhattan to align against, but our collective action problems aren't just going to solve themselves ¯`\_(ツ)_/¯`. Plus, for those of you that are bearish on humanity anyways (ASI or not), what's the worst that can happen?
 
 # Note
 
-AI transparency note: AI was used to proofread for typos (see full transcript [here]() and version history [here](https://github.com/mw3i/article--ai-as-dr-manhattan)), and to make the diagrams based on a description I provided (with the exception of 'cooperation-external-threat.png', which ChatGPT came up with). No words were written by AI, directly or indirectly (excluding text inside of figures).
+AI transparency note: AI was used to proofread for typos, and to make the diagrams based on a description I provided (with the exception of 'cooperation-external-threat.png', which ChatGPT came up with). No words were written by AI, directly or indirectly (excluding text inside of figures).
+
+Version history published [here](https://github.com/mw3i/article--ai-as-dr-manhattan) for transparency.
 
 # Footnotes
 
