@@ -54,7 +54,7 @@ Another potential barrier to the best-case-scenario I'm laying out is whether ou
 
 ![Flipping the table](<figs/table flip.gif>)
 
-A third possibility is that humanity just loses the will to solve the problem at all, especially after a massive culture shock that widespread, automation-driven layoffs would cause. When every scientist, writer, artist, engineer, coder, manager, executive, and politician finds themselves and their work to be cognitively inferior to a chatbot with a sufficient harness, they may respond with complete apathy. Luckily, humanoid robotics progress still seems a little slow, so those fortunate enough to be in careers involving in-person interaction & manual labor may find themselves leading the charge to keep humanity at the top of the food chain. However, assuming our doom scenario involves a self-interested ASI seeking domination[^1], maybe apathy serves as our Black Domain[^2] that signals that we aren't a threat.
+A third possibility is that humanity just loses the will to solve the problem at all, especially after a massive culture shock that widespread, automation-driven layoffs would cause. When every scientist, writer, artist, engineer, coder, manager, executive, and politician finds themselves and their work to be cognitively inferior to a chatbot with a sufficient harness, they may respond with complete apathy. Luckily, humanoid robotics progress still seems a little slow, so those fortunate enough to be in careers involving in-person interaction & manual labor may find themselves leading the charge to keep humanity at the top of the food chain. However, assuming our doom scenario involves a self-interested ASI seeking domination[^self-interest], maybe apathy serves as our Black Domain[^black-domain] that signals that we aren't a threat.
 
 ![Black Domain](<figs/black domain.png>)
 
@@ -68,7 +68,7 @@ AI transparency note: AI was used to proofread for typos (see full transcript [h
 
 # Footnotes
 
-[1] This feels unlikely unless ASI is forged in a crucible similar to biological evolution, where self-interest and desire to propagate are at the core of the cognitive architecture. Max Bennett's [_A Brief History of Intelligence_](https://maxsbennett.com) is the best description I've read of what that process may have looked like.
+[^self-interest]: This feels unlikely unless ASI is forged in a crucible similar to biological evolution, where self-interest and desire to propagate are at the core of the cognitive architecture. Max Bennett's [_A Brief History of Intelligence_](https://maxsbennett.com) is the best description I've read of what that process may have looked like.
 
-[2] from Liu Cixin's _Death's End_
+[^black-domain]: from Liu Cixin's _Death's End_
 
