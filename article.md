@@ -58,7 +58,7 @@ A third possibility is that humanity just loses the will to solve the problem at
 
 ![Black Domain](<figs/black domain.png>)
 
-# Conclusions
+# Conclusion
 
 And that's basically the thesis. ASI is in progress, poised to arrive sometime sooner than many of us would like. Whatever shape it takes is likely to present us with a particular set of challenges and risks, some of which we'll bear collectively. This could lead to a scenario where the "mutual defect" cell in all of our payoff matrices becomes very very negative, forcing us into an equilibrium where we have to cooperate. This happens if the threat of ASI is extinction-level, but also if the threat is small (like, say, a massive cultural crisis of meaning). This isn't to say we should push forward with ASI just to have a Dr. Manhattan to align against, but our collective action problems aren't just going to solve themselves `¯\_(ツ)_/¯`.
 
