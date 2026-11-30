@@ -2,7 +2,7 @@
 title: Maybe ASI will be our Dr. Manhattan
 ---
 
-A fundamental challenge facing social organisms are collective action problems: when unaligned local or subgroup incentives lead to bad outcomes for the population as a whole. For example:
+A fundamental challenge facing social organisms is the collective action problem: when unaligned local or subgroup incentives lead to bad outcomes for the population as a whole. For example:
 
 - climate change
 - arms races (nuclear, bioweapons)
@@ -22,7 +22,7 @@ It's easy to imagine how the end result could lead to either (a) near-infinite h
 
 (skip to the next section if you already have a handle on this)
 
-Of the various barriers that make collective action problems difficult to solve, the most obvious is that local incentives direct individual agents to move in the direction opposite of a globally better solution. For example, imagine a village that lives off the fish from a local river. The river can easily sustain the village for the season as long as they avoid fishing too much (collapsing the fish population). However, each individual is trying to capture as big of a surplus as possible, even if that surplus exceeds their particular needs. How does the village solve that collective action problem? They all agree to strictly adhere to a fishing quota, ensuring a catch never exceeds what the river can sustain.
+Of the various barriers that make collective action problems difficult to solve, the most obvious is that local incentives direct individual agents to move in the direction opposite of a globally better solution. For example, imagine a village that lives off the fish from a local river. The river can easily sustain the village for the season as long as they avoid fishing too much (collapsing the fish population). However, each individual is trying to capture as big of a surplus as possible, even if that surplus exceeds their particular needs. How does the village solve that collective action problem? They all agree to strictly adhere to a fishing quota, ensuring the total catch never exceeds what the river can sustain.
 
 ![Fishing payoff matrix](<figs/fishing-dilemma.png>)
 
@@ -34,7 +34,7 @@ Humanity seems to have evolved various psycho-social and cultural mechanisms tha
 
 # ASI as Dr. Manhattan
 
-The movie _Watchmen_ places humanity against a backdrop of nuclear Armageddon due to the conflict between the US and the USSR (and their failure to cooperate). [SPOILER] Intent on saving humanity from annihilation, Ozymandias (the film's villian) comes up with a clever solution to resolve the collective action problem facing the US and the USSR (a nuclear escalation neither could get out of). He bombs a bunch of major cities throughout the world -- killing millions -- and blames it on the only superhuman character in the film capable of such an act: Dr. Manhattan. Facing a new common enemy, the US and USSR agree to cooperate -- ending their conflict and saving humanity from extinction.
+The movie _Watchmen_ places humanity against a backdrop of nuclear Armageddon due to the conflict between the US and the USSR (and their failure to cooperate). [SPOILER] Intent on saving humanity from annihilation, Ozymandias (the film's villain) comes up with a clever solution to resolve the collective action problem facing the US and the USSR (a nuclear escalation neither could get out of). He bombs a bunch of major cities throughout the world -- killing millions -- and blames it on the only superhuman character in the film capable of such an act: Dr. Manhattan. Facing a new common enemy, the US and USSR agree to cooperate -- ending their conflict and saving humanity from extinction.
 
 ![Watchmen final scene](<figs/watchmen final scene.jpg>)
 
@@ -54,13 +54,13 @@ We're also in trouble if our hatred of each other trumps our love for our own li
 
 ![Flipping the table](<figs/table flip.gif>)
 
-A third possibility is that humanity just loses the will to solve the problem at all, especially after the massive culture shock that ASI is likely to cause. When every scientist, writer, artist, engineer, coder, manager, executive, and politician finds themselves and their work to be cognitively inferior to a sufficiently-harnessed chatbot, they may respond with apathy. Luckily, humanoid robotics may be progressing rather slow, so those fortunate enough to be in careers involving in-person interaction & manual labor may find themselves leading the motivational charge to keep humanity at the top of the food chain. However, assuming our doom scenario involves a self-interested ASI seeking domination[^self-interest], maybe apathy serves as our Black Domain[^black-domain] that signals we aren't a threat.
+A third possibility is that humanity just loses the will to solve the problem at all, especially after the massive culture shock that ASI is likely to cause. When every scientist, writer, artist, engineer, coder, manager, executive, and politician finds themselves and their work to be cognitively inferior to a sufficiently-harnessed chatbot, they may respond with apathy. Luckily, humanoid robotics may be progressing rather slowly, so those fortunate enough to be in careers involving in-person interaction & manual labor may find themselves leading the motivational charge to keep humanity at the top of the food chain. However, assuming our doom scenario involves a self-interested ASI seeking domination[^self-interest], maybe apathy serves as our Black Domain[^black-domain] that signals we aren't a threat.
 
 ![Black Domain](<figs/black domain.png>)
 
 # Conclusions
 
-And that's basically the thesis. ASI is in progress, poised to arrive sometime sooner than many of us would like. Whatever shape it takes is likely to present us with a particular set of challenges and risks, some of which we'll bear collectively. This could lead to a scenario where the "mutual defect" cell in all of our payoff matrices becomes very very negative, forcing us into an equilibrium where we have to cooperate. This happens if the threat of ASI is extinction-level, but also if the threat is small (like, say, a massive cultural crisis of meaning). This isn't to say we should push forward with ASI just to have a Dr. Manhattan to align against, but our collective action problems aren't just going to solve themselves ¯`\_(ツ)_/¯`.
+And that's basically the thesis. ASI is in progress, poised to arrive sometime sooner than many of us would like. Whatever shape it takes is likely to present us with a particular set of challenges and risks, some of which we'll bear collectively. This could lead to a scenario where the "mutual defect" cell in all of our payoff matrices becomes very very negative, forcing us into an equilibrium where we have to cooperate. This happens if the threat of ASI is extinction-level, but also if the threat is small (like, say, a massive cultural crisis of meaning). This isn't to say we should push forward with ASI just to have a Dr. Manhattan to align against, but our collective action problems aren't just going to solve themselves `¯\_(ツ)_/¯`.
 
 ---
 **AI transparency note**: AI was used to proofread for typos, and to make figures based on a description I provided (with the exception of 'cooperation-external-threat.png', which ChatGPT came up with on its own). No words were written by AI, directly or indirectly (excluding some text inside of figures). Version history and commits published [here](https://github.com/mw3i/article--ai-as-dr-manhattan).
@@ -71,4 +71,4 @@ And that's basically the thesis. ASI is in progress, poised to arrive sometime s
 
 [^black-domain]: from Liu Cixin's _Death's End_
 
-[^costs-of-cooperation] Though notably, cooperation isn't always sunshine and roses -- requiring sacrifices that many may not want to make. The payoff for mutual cooperation only needs to be less awful than the payoff of defection.
+[^costs-of-cooperation]: Though notably, cooperation isn't always sunshine and roses -- requiring sacrifices that many may not want to make. The payoff for mutual cooperation only needs to be less awful than the payoff of defection.
